@@ -11,7 +11,7 @@
 html{
   background-color: var(--Slate-300);
   font-family: "Outfit", sans-serif;
-  font-size: 15px;
+  font-size: 13px;
 }
 .page{
   display: flex;
