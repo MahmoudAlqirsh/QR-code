@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --Slate-300: hsl(212, 45%, 89%);
+  --Slate-500: hsl(216, 15%, 48%);
+  --Slate-900: hsl(218, 44%, 22%);
+}
+html{
+  background-color: var(--Slate-300);
+}
+.qr-code{
+  font-size: 15px;
+  font-weight: 400;
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.qr-code .container{
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+  background-color: white;
+  max-width: 350px;
+  border-radius: 15px;
+}
+.qr-code .container img{
+  width: 100%;
+  padding: 20px;
+  border-radius: 40px;
+}
+.qr-code .container .qrcode-card{
+  padding: 20px;
+  font-weight: 700;
+}
+.qr-code .container .qrcode-card .main-text{
+  color: var(--Slate-900);
+  padding-bottom:10px ;
+}
+.qr-code .container .qrcode-card .sec-text{
+  color: var(--Slate-500);
+  padding-bottom:10px ;
+}
